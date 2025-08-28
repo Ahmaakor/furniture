@@ -1,0 +1,67 @@
+.testimonial{
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    /* background-color: #f0f8ff; */
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+.title{
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #28585c;
+}
+
+.form{
+    padding: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 1rem;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.formTitle{
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #28585c;
+    margin-bottom: 1rem;
+}
+
+.formReal{
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 1rem;
+}
+.nameInput, .emailInput{
+    width: 100%;
+    height: 40px;
+    border: 1px solid black;
+    display: flex;
+    position: relative;
+}
+.icon{
+    position: absolute;
+    top: 5px;
+    left: 10px;
+    font-size: 1.7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nameInput input, .emailInput input{
+    all: unset;
+    padding-left: 50px;
+    width: calc(100%-50px);
+    height: 100%;
+}
+.btn{
+    all: unset;
+    background-color: #28585c;
+    color: aliceblue;
+    padding: 8px 16px;
+}

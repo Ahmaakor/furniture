@@ -1,0 +1,84 @@
+.collections{
+    padding-bottom: 2rem;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+.title{
+    margin: 2rem auto 0rem;
+    font-size: 2rem;
+    font-weight: 300;
+    text-align: center;
+}
+.subTitle{
+    margin: 0 auto 1rem;
+    font-size: 1rem;
+    color: #28585c;
+    text-align: center;
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 2rem;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    gap: 1rem;
+}
+.imageContainer{
+    overflow: hidden;
+    height: 400px;
+    width: 100%;
+    border: 2px solid #f7f7f7;
+}
+.imageContainer img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.detail{
+    display: grid;
+}
+.productName{
+    font-weight: 600;
+    font-size: 20px;
+}
+.action{
+    position: absolute;
+    right: -90px;
+    top: 0;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    transition: 0.2s;
+}
+.card:hover .action{
+    right: 0;
+}
+.action .addToCart, .action .like{
+    height: 50px;
+    width: 50px;
+    font-size: 2rem;
+    background-color: #28585c50;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s;
+}
+.addToCart:hover, .like:hover{
+    background-color: #28585c70;
+}

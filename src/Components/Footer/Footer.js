@@ -8,7 +8,7 @@ function Footer() {
             <div className={`container ${styles.container}`}>
                 <div className={styles.top}>
                     <div className={styles.about}>
-                        <div className={styles.companyName}>Furniture</div>
+                        <div className={styles.companyName}>StackSmith</div>
                         <div className={styles.txt}>At HomeSmart, we make living easy and stylish. Whether you're designing a cozy nook or a full home makeover, we provide expert guidance and unique exclusive pieces. Start your next transformation with confidence. Furnish with HomeSmart today!</div>
                     </div>
                     <div className={styles.quickLinks}>

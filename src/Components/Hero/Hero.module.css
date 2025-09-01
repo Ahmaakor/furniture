@@ -1,11 +1,12 @@
 .hero{
-    background-image: url(https://i.pinimg.com/originals/f4/e0/5b/f4e05b4d6c60d0d77905fb0ad5a7b770.jpg);
-    background-color: rgba(0, 0, 0, 0.2);
+    background-image: url(https://mychatte.ru/upload/iblock/f1c/f1c807485a64538418929c7f078fc1dd.jpg);
+    background-color: rgba(0, 0, 0, 0.441);
+    
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
     background-blend-mode: darken;
-    height: 90vh;
+    height: 100vh;
     max-height: 1000px;
     display: flex;
     justify-content: center;
@@ -17,19 +18,21 @@
     align-items: center;
 }
 .content{
-    width: 50%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
 }
 
 .text .headline{
-    color: #28585c;
+    color: white;
     font-size: 35px;
-    font-weight: bold;
+    font-weight: 900;
     text-transform: uppercase;
     /* margin-bottom: 1rem; */
 }
 
 .text .desc{
-    color: #f8f8f9;
+    color: #e3f1df;
     font-size: 18px;
     line-height: 33px;
     /* mix-blend-mode: difference; */
@@ -42,17 +45,39 @@
 }
 
 .buttons .shopBtn, .buttons .exploreBtn{
-    padding: 0.5rem 1rem;
+    padding: 0.8rem 1.6rem;
     text-decoration: none;
+    border: 2px solid #28585c;
+    border-radius: 5px;
 
 }
 
 .buttons .shopBtn{
-    background-color: #d2dfeb;
+    background-color: #fff;
     color: #28585c;
 }
 
 .buttons .exploreBtn{
     background-color: #28585c;
-    color: #d2dfeb;
+    color: #fff;
+}
+
+.heroImage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.heroImage img{
+    width: 100%;
+    mix-blend-mode: multiply;
+}
+
+@media (max-width: 800px) {
+    .hero{
+        height: fit-content;
+        min-height: 100vh;
+    }
+  .content{
+    grid-template-columns: 1fr;
+  }
 }

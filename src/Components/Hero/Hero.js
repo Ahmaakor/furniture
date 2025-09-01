@@ -17,6 +17,9 @@ function Hero() {
               <Link to="/" className={styles.exploreBtn} >Explore Collections</Link>
             </div>
           </div>
+          {/* <div className={styles.heroImage}>
+            <img src="https://avatars.mds.yandex.net/i?id=4c7f126c10cd8a7cddce457f710097e9_l-5233529-images-thumbs&ref=rim&n=13&w=1500&h=1000" alt="" />
+          </div> */}
         </div>
       </div>
     </div>
